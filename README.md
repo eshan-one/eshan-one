@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:4C1D95,100:A855F7&text=Eshan%20Shikarkhane&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20AI-backed%20products%20on%20Postgres&descSize=18&descAlignY=60" alt="Eshan Shikarkhane" width="100%" />
+<img src="./assets/banner.svg" alt="Eshan Shikarkhane, software engineer" width="100%" />
 
 <a href="https://github.com/eshan-one">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Software+engineer+at+Ultraship;Building+LiftDrop+in+public;Backend+systems+that+move+money+and+serve+AI;One+commit%2C+one+problem%2C+one+chapter+at+a+time" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4ADE80&center=true&vCenter=true&width=640&lines=Software+engineer+at+Ultraship;Building+LiftDrop+in+public;Backend+systems+that+move+money+and+serve+AI;One+commit%2C+one+problem%2C+one+chapter+at+a+time" alt="Typing intro" />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/eshanone/"><img src="https://img.shields.io/badge/LinkedIn-eshanone-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://twitter.com/eshan_one"><img src="https://img.shields.io/badge/X-@eshan__one-4C1D95?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.linkedin.com/in/eshanone/"><img src="https://img.shields.io/badge/LinkedIn-eshanone-16A34A?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://twitter.com/eshan_one"><img src="https://img.shields.io/badge/X-@eshan__one-14532D?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
 </div>
 
@@ -85,8 +85,8 @@ A small working project for each chapter of *System Design Interview Vol. 1*, st
 
 If you're building something with AI on a solid backend, I'd like to hear about it.
 
-<a href="https://www.linkedin.com/in/eshanone/"><img src="https://img.shields.io/badge/Say%20hi%20on%20LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="Say hi on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/eshanone/"><img src="https://img.shields.io/badge/Say%20hi%20on%20LinkedIn-16A34A?style=for-the-badge&logo=linkedin&logoColor=white" alt="Say hi on LinkedIn" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:4C1D95,100:A855F7&section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:052E16,100:22C55E&section=footer" alt="" width="100%" />
 
 </div>
