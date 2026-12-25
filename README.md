@@ -1,5 +1,7 @@
 # Eshan Shikarkhane
 
-Software engineer, about three years across full-stack and backend work, mostly in payments. Now at Ultraship. I build small systems in public and am moving toward AI engineering by building applications.
+Software engineer from India, about three years in full-stack and backend work, mostly payments. I'm moving into applied AI engineering by building small systems in public and measuring them.
+
+**Now building:** Payments Copilot, an AI agent on Razorpay test data that explains failed payments and refunds, with RAG, evals and human approval before any refund. Demo coming soon.
 
 [LinkedIn](https://www.linkedin.com/in/eshanone/) · [X](https://twitter.com/eshan_one)
